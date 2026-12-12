@@ -1,0 +1,12 @@
+class Yakou
+
+impl Yakou {
+
+}
+
+trait Eq {
+}
+
+impl<T> Eq for T {
+
+} 
